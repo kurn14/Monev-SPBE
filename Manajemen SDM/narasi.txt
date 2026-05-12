@@ -1,0 +1,41 @@
+Pengembangan ekosistem manajemen Sumber Daya Manusia (SDM) di lingkungan Kementerian Perindustrian (Kemenperin) dirancang untuk menciptakan birokrasi yang lincah, transparan, dan terintegrasi secara nasional.
+
+Narasi berikut menggambarkan bagaimana sinergi antara platform nasional dan internal bekerja dalam satu kesatuan:
+
+---
+
+## Ekosistem Digital SDM Kementerian Perindustrian
+
+Dalam upaya mewujudkan transformasi digital, Kementerian Perindustrian mengadopsi strategi **Dual-System Integration**. Strategi ini menghubungkan kewajiban administratif nasional dengan fleksibilitas operasional internal melalui dua pilar utama:
+
+### 1. MyASN BKN: Jangkar Data Nasional
+
+Sebagai bagian dari aparatur sipil negara, setiap pegawai Kemenperin terhubung langsung dengan **MyASN** yang dikelola oleh Badan Kepegawaian Negara (BKN).
+
+* **Fungsi Utama:** Menjadi sumber kebenaran (*single source of truth*) untuk data fundamental pegawai, mulai dari riwayat kepangkatan, pemutakhiran data mandiri, hingga layanan pensiun.
+* **Peran:** MyASN memastikan bahwa seluruh profil karier pegawai Kemenperin tercatat secara sah di level nasional, mempermudah mobilitas antar-instansi dan sinkronisasi kebijakan pusat.
+
+### 2. Sipegi (Sistem Informasi Kepegawaian): Mesin Operasional Internal
+
+Untuk kebutuhan yang lebih spesifik dan teknis di lingkungan kementerian, Kemenperin mengandalkan **Sipegi**. Aplikasi ini dirancang untuk mengakomodasi alur kerja internal yang dinamis.
+
+* **Akses Terpusat:** Sipegi menjadi bagian integral dari portal **intranew.kemenperin.go.id**, sebuah ekosistem *Intranet* yang berfungsi sebagai *one-stop-service* bagi seluruh pegawai.
+* **Fitur Utama:** Meliputi pengelolaan kinerja harian, absensi digital, pengajuan izin/cuti, hingga pemantauan tunjangan kinerja yang disesuaikan dengan regulasi internal Kemenperin.
+
+---
+
+## Mekanisme Kerja dan Sinergi
+
+Integrasi ini menciptakan alur kerja yang efisien bagi pegawai maupun pengelola kepegawaian (Biro SDM):
+
+* **Single Entry Point:** Pegawai cukup masuk melalui portal **Intranew** untuk mengakses Sipegi. Di sini, interaksi harian seperti pengisian sasaran kinerja (SKP) dan presensi dilakukan secara *real-time*.
+* **Sinkronisasi Data:** Data yang bersifat substansial pada Sipegi akan disinkronkan dengan **MyASN BKN**. Hal ini memastikan tidak ada duplikasi data atau perbedaan informasi antara apa yang tercatat di kementerian dengan apa yang diakui oleh negara.
+* **Transparansi Karier:** Melalui kedua aplikasi ini, pegawai memiliki kontrol penuh terhadap data pribadi mereka. Pegawai dapat memantau progres kenaikan pangkat di MyASN, sembari tetap fokus pada produktivitas kerja yang tercatat di Sipegi.
+
+---
+
+## Dampak Strategis
+
+Dengan penggunaan **MyASN** dan **Sipegi via Intranew**, Kementerian Perindustrian berhasil memangkas birokrasi kertas (*paperless*) dan mempercepat pengambilan keputusan berbasis data (*data-driven decision making*). Sistem ini memastikan bahwa setiap talenta di Kemenperin dikelola secara profesional untuk mendukung visi industri nasional yang tangguh.
+
+> **Catatan:** Sinergi ini memastikan bahwa setiap pegawai tidak hanya menjadi angka dalam database nasional, tetapi menjadi aset yang produktivitasnya terjaga dan hak-hak kepegawaiannya terpenuhi secara sistematis.
